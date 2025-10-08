@@ -1,0 +1,307 @@
+/* Global Styles - Clean Professional Theme */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Roboto', 'Segoe UI', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #ffffff;
+  min-height: 100vh;
+  color: #2d3748;
+}
+
+.App {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+/* Welcome Page Specific Styles - Clean Professional */
+.welcome-page {
+  background: #ffffff;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.welcome-hero {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  margin: 20px 0;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.music-note-icon {
+  animation: float 3s ease-in-out infinite;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.welcome-title {
+  color: #2d3748;
+  font-weight: bold;
+}
+
+.glass-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.credentials-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 20px 0;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.role-chip {
+  background: #2d3748;
+  color: white;
+  font-weight: 500;
+}
+
+.admin-chip {
+  background: #4a5568;
+  color: white;
+}
+
+.instructor-chip {
+  background: #4a5568;
+  color: white;
+}
+
+.student-chip {
+  background: #4a5568;
+  color: white;
+}
+
+.feature-card {
+  background: #ffffff;
+  color: #2d3748;
+  border-radius: 12px;
+  padding: 30px;
+  height: 100%;
+  transition: all 0.3s ease;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.sample-data-card {
+  background: #ffffff;
+  color: #2d3748;
+  border-radius: 12px;
+  padding: 30px;
+  height: 100%;
+  transition: all 0.3s ease;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.sample-data-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.login-button {
+  background: #2d3748;
+  border: 0;
+  border-radius: 12px;
+  color: white;
+  height: 48px;
+  padding: 0 30px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.login-button:hover {
+  background: #1a202c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.register-button {
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  color: #4a5568;
+  height: 48px;
+  padding: 0 30px;
+  transition: all 0.3s ease;
+  background: #ffffff;
+  font-weight: 500;
+}
+
+.register-button:hover {
+  background: #f7fafc;
+  border-color: #cbd5e0;
+  color: #2d3748;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Login/Register Form Styles */
+.auth-container {
+  background: #ffffff;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-paper {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.auth-title {
+  color: #2d3748;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  color: #4a5568;
+  margin-bottom: 30px;
+}
+
+/* Dashboard Styles */
+.dashboard-container {
+  background: #f9fafb;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.dashboard-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  border: 1px solid #e2e8f0;
+  height: 100%;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.action-card {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #ffffff;
+  color: #2d3748;
+  border-radius: 12px;
+  padding: 25px;
+  height: 100%;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.action-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.profile-avatar {
+  background: #2d3748;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Form Styles */
+.form-container {
+  background: #f9fafb;
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.form-paper {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+  border: 1px solid #e2e8f0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .welcome-hero {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .credentials-card {
+    padding: 20px;
+    margin: 10px 0;
+  }
+  
+  .auth-paper {
+    padding: 30px 20px;
+  }
+  
+  .form-paper {
+    padding: 30px 20px;
+  }
+}
+
+/* Loading Animation */
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f7fafc;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
